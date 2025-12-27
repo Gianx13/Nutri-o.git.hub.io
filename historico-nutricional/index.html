@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>historico de Paciente</title>
+    <link rel="stylesheet" href="historico.css">
+    <link rel="icon" type="image/png" href="log.png">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <a href="../index.html"><img src="../log.png" width="30" height="30" class="me-2"> </a>
+                <span>Nutri +</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="../index.html">Home</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <input type="text" id="buscarNome" placeholder="Buscar por nome">
+    <button onclick="buscarPaciente()">Buscar</button>
+
+    <div id="resultado"></div>
+
+
+    <script src="historico.js"></script>
+
+</body>
+
+</html>

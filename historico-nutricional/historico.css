@@ -1,0 +1,100 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  min-height: 100vh;
+}
+
+.navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand span {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #2c2c2c;
+}
+
+#buscarNome {
+  display: block;
+  margin: 40px auto 10px auto;
+  width: 320px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+#buscarNome:focus {
+  outline: none;
+  border-color: #4f5dff;
+  box-shadow: 0 0 0 2px rgba(79, 93, 255, 0.15);
+}
+
+button {
+  display: block;
+  margin: 0 auto 30px auto;
+  padding: 10px 26px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4f5dff;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #3d49d9;
+}
+
+#resultado {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.card-paciente {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card-paciente h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #2c2c2c;
+}
+
+.card-paciente p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+.prescricao {
+  margin-top: 12px;
+  padding: 12px;
+  background-color: #f1f3ff;
+  border-left: 4px solid #4f5dff;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333;
+}
+
+.sem-resultado {
+  text-align: center;
+  color: #888;
+  font-size: 15px;
+  margin-top: 40px;
+}
